@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer rounded vault crest -->
+    <path
+        android:fillColor="#F9F9F6"
+        android:pathData="M34,26 L74,26 C77.3,26 80,28.7 80,32 L80,78 C80,80.2 77.5,81.5 75.7,80.2 L54,65 L32.3,80.2 C30.5,81.5 28,80.2 28,78 L28,32 C28,28.7 30.7,26 34,26 Z" />
+    <!-- Inner indigo book spine accent -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M38,36 L70,36 L70,41 L38,41 Z" />
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M38,46 L64,46 L64,51 L38,51 Z" />
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M38,56 L58,56 L58,61 L38,61 Z" />
+</vector>

@@ -1,0 +1,1791 @@
+{
+  "version": 1,
+  "title": "CSE R25 ? 4-Semester Study Resource Hub",
+  "regulation": "R25",
+  "branch": "Computer Science and Engineering",
+  "college": "VNR Vignana Jyothi Institute of Engineering and Technology",
+  "semesters": [
+    {
+      "id": 1,
+      "semester_key": "semester_1",
+      "name": "Semester 1",
+      "subjects": [
+        {
+          "id": 1,
+          "semester_id": 1,
+          "code": "25BS1MT101",
+          "name": "Matrices and Calculus",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 1,
+              "subject_id": 1,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/12jQh1d_AwNNF3odzwXttjClMV-9O6rIc/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 1 - Matrices.pdf"
+            },
+            {
+              "id": 2,
+              "subject_id": 1,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/18_JyyjsduXscRUmopHhPdrBhX3el7lyM/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 2 - Eigen values & vectors.pdf"
+            },
+            {
+              "id": 3,
+              "subject_id": 1,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1MXDWHEOdGNS5XD3MLo2Ix2j22Dbo9GlQ/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 3 - Calculus.pdf"
+            },
+            {
+              "id": 4,
+              "subject_id": 1,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1n9o6Y1gxB5tSo0GYHiQmZauqRP7gXBTu/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 4 - Multivariable Calculus.pdf"
+            },
+            {
+              "id": 5,
+              "subject_id": 1,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1xUE4zW3NwZZt7zC9GOqHrs-tlPRgJwGq/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 5 - Multivariable Calculus.pdf"
+            },
+            {
+              "id": 92,
+              "subject_id": 1,
+              "unit": "Unit 0",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1cdMrGEIKSRz0FggDv8E9-7rzQL4WQFsg/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "semester_id": 1,
+          "code": "25BS1CH101",
+          "name": "Chemistry for Engineers",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 6,
+              "subject_id": 2,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1fnkNJm65PRVn5utYZSMv3mfSgV2Lq84M/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Water and its treatment.pdf"
+            },
+            {
+              "id": 7,
+              "subject_id": 2,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1GAiCJRuAlHqc0bpICJixpup1XD2JZ7nu/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Electrochemistry"
+            },
+            {
+              "id": 8,
+              "subject_id": 2,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Mq8a_UpIxaFdlWMhrK_Vb379A1cVon54/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Energy Sources & Battery Tech.pdf"
+            },
+            {
+              "id": 9,
+              "subject_id": 2,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Muem3Uv-TRVhuiP2zwGfi4vBLWUcC1Pd/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Polymeric Materials.pdf"
+            },
+            {
+              "id": 10,
+              "subject_id": 2,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1JFuMAwDg_cleVmcot0lB0XQnYQe45-we/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-5 Notes.pdf"
+            },
+            {
+              "id": 91,
+              "subject_id": 2,
+              "unit": "Unit 2",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/11Q1l34g70Z46cyUURsadw71OZn_XTH-j/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Corrosion"
+            },
+            {
+              "id": 93,
+              "subject_id": 2,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1G3e6eItOmeo1mbmMLFvS0bqt4huoil3E/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 117,
+              "subject_id": 2,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Y5-l_7u10FUr7wVYHSmAv2dt1GS_5BhU/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "EC UNIT 2.pdf"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "semester_id": 1,
+          "code": "25ES1EE101",
+          "name": "Basic Electrical Engineering",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 11,
+              "subject_id": 3,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1iP6SYiLUtGlR3-t6A9jCHbewPsrNA-N_/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DC Circuits.pdf"
+            },
+            {
+              "id": 12,
+              "subject_id": 3,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/152MLIwfQshPYVCMejNE9-GbUvyk3GTVc/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Transformers.ppt"
+            },
+            {
+              "id": 75,
+              "subject_id": 3,
+              "unit": "Unit 1,2",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1VHCuNtnWuC6hn1Am2Tu3mL4eENKoNhwz/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Notes-mid1"
+            },
+            {
+              "id": 76,
+              "subject_id": 3,
+              "unit": "Unit-3",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1I02eDtB9-BaUnvjW4zxHKSj27l26FnQu/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DC Machines"
+            },
+            {
+              "id": 77,
+              "subject_id": 3,
+              "unit": "Unit-4",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1gADZi1BbYKUfuJhYBe5CnYTOHgeaDTiM/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Induction Motor"
+            },
+            {
+              "id": 78,
+              "subject_id": 3,
+              "unit": "unit 4",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1J8IKK6mUl8IOvd6-ujQvRfPoEcZUOfu2/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Notes"
+            },
+            {
+              "id": 79,
+              "subject_id": 3,
+              "unit": "All Units",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1afKX9Sji0u7S4TuxvvSGuVvBGBvBdT76/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Notes"
+            },
+            {
+              "id": 94,
+              "subject_id": 3,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/10jf-npvo7F8uJA9ZDNl56e9OOb0sgLoa/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 118,
+              "subject_id": 3,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1mxJ89y_9LPa5U7-x-oqIghIz-Xy6oCDG/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DC Circuits.pdf"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "semester_id": 1,
+          "code": "25ES1CS101",
+          "name": "Programming for Problem Solving",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 13,
+              "subject_id": 4,
+              "unit": "",
+              "type": "Book",
+              "url": "https://drive.google.com/file/d/1kL5fwACUOtmVq9roFSRKZKu08xeFl3tj/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Let us C - Yashwant Kanetkar.pdf"
+            },
+            {
+              "id": 95,
+              "subject_id": 4,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/12Hu1EpjnVs1EpXzq9WZGTJ1j-7ZJe1OB/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 115,
+              "subject_id": 4,
+              "unit": "",
+              "type": "Tutorial / Learning Resource",
+              "url": "https://www.geeksforgeeks.org/c/c-programming-language/",
+              "description": "Complete C programming tutorials, concepts, examples, and learning material.",
+              "website": "GeeksforGeeks",
+              "source_regulation": "R25",
+              "file_name": "C Programming Language"
+            },
+            {
+              "id": 116,
+              "subject_id": 4,
+              "unit": "Reference Textbook",
+              "type": "Textbook",
+              "url": "https://drive.google.com/file/d/1tPoGGyBBxNDuzqhLNIb0Z1sNWu9fNUCX/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Computing Fundamentals  &  C Programming"
+            },
+            {
+              "id": 119,
+              "subject_id": 4,
+              "unit": "",
+              "type": "Book",
+              "url": "https://drive.google.com/file/d/1-UjkHS54BHOt9rkjRHRsPD3w0ApC-CTj/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "C Language.pdf"
+            },
+            {
+              "id": 120,
+              "subject_id": 4,
+              "unit": "",
+              "type": "Topic",
+              "url": "https://drive.google.com/file/d/1-I_nz2nfT7Dn0zKrjni1WBsVkBxdCPNe/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "pointers.pdf"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "semester_id": 1,
+          "code": "25ES3ME101",
+          "name": "Engineering Drawing",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 16,
+              "subject_id": 5,
+              "unit": "",
+              "type": "Book",
+              "url": "https://drive.google.com/file/d/1tYvJNEmfeA8XQrTLm65Nryxr9AW3iwcQ/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ED - Basant Agrawal.pdf"
+            },
+            {
+              "id": 96,
+              "subject_id": 5,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/17cqjV4rMgWmuyPgNqr2olIwKIOdzPDU1/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "semester_id": 1,
+          "code": "25BS2CH101",
+          "name": "Engineering Chemistry Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 7,
+          "semester_id": 1,
+          "code": "25ES2CS101",
+          "name": "Programming for Problem Solving Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 8,
+          "semester_id": 1,
+          "code": "25ES2IT101",
+          "name": "IT Workshop",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 9,
+          "semester_id": 1,
+          "code": "25ES2EE101",
+          "name": "Basic Electrical Engineering Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 45,
+          "semester_id": 1,
+          "code": "25MN6HS101",
+          "name": "Induction Programme",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "semester_key": "semester_2",
+      "name": "Semester 2",
+      "subjects": [
+        {
+          "id": 11,
+          "semester_id": 2,
+          "code": "25BS1MT106",
+          "name": "Ordinary Differential Equations, Laplace Transforms and Vector Calculus",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 17,
+              "subject_id": 11,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1LHDenWnM7Rw1dAYOPpzDJnaZS0LNjCsE/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "odvecunit1.pdf"
+            },
+            {
+              "id": 18,
+              "subject_id": 11,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1o_gzwBphWZoIyVHUw5AB_GHmfyU1vdcu/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Vector Calculus.pdf"
+            },
+            {
+              "id": 19,
+              "subject_id": 11,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/17oF2v0rpSU05yDpftk_4sdNusBT8M592/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 3.pdf"
+            },
+            {
+              "id": 20,
+              "subject_id": 11,
+              "unit": "Unit 3-5",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1Zt4EexPFGE8kIckqCwvXf7D9CpwEfJ49/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "unit 3-5.pdf"
+            },
+            {
+              "id": 21,
+              "subject_id": 11,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/17AzzyCVeqx8Rz55bclUEfhvQg0r6K0KO/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "unit 5 odevc.pdf"
+            },
+            {
+              "id": 97,
+              "subject_id": 11,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1ndWB5NrUvF1iJsUMbchRJcf7zsGQHKuv/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 121,
+              "subject_id": 11,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1ZLBA130qN_RnNZ0BehfVHmCR78-GpUaM/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ode u3_greeshma.pdf"
+            },
+            {
+              "id": 122,
+              "subject_id": 11,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1vjid_2yyW0vPY8j980NZN_NV1IUzf-cl/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "unit 4.pdf"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "semester_id": 2,
+          "code": "25HS1EN101",
+          "name": "English for Skill Enhancement",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 28,
+              "subject_id": 13,
+              "unit": "",
+              "type": "Textbook",
+              "url": "https://drive.google.com/file/d/1U1tmSl2-Qm8wwQXA-o5XyTolwo9i3OWK/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ENG-TB1.pdf"
+            },
+            {
+              "id": 29,
+              "subject_id": 13,
+              "unit": "",
+              "type": "Grammar",
+              "url": "https://drive.google.com/file/d/1fx6sTahQMg8RAFDV5uVLQKMMj5Dnv19G/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Agreement, Conjunctions, Punctuation.pdf"
+            },
+            {
+              "id": 98,
+              "subject_id": 13,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1id0ukq9eI8xUdRKa78wi4VwVuBCqhlCc/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "semester_id": 2,
+          "code": "25ES1EC101",
+          "name": "Electronic Devices and Circuits",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 30,
+              "subject_id": 14,
+              "unit": "ALL UNITS",
+              "type": "All Units",
+              "url": "https://drive.google.com/file/d/1V_gcLjcpPYHfw7oRx_O93mAgjBBt8WCk/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "EDC_notespdf"
+            },
+            {
+              "id": 99,
+              "subject_id": 14,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1WFs_tnYbTMgneGK09nq-FW_v2vNhK1n1/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "semester_id": 2,
+          "code": "25ES1IT102",
+          "name": "Data Structures",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 89,
+              "subject_id": 15,
+              "unit": "All Units",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1GQvDozfJi_Cq3JZmA357nl2AcdLktgiF/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "All Units"
+            },
+            {
+              "id": 90,
+              "subject_id": 15,
+              "unit": "Unit 1-5",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1E29A5b3WTtaCLCKeNhZkeFnmAX-2KBw5/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit 1-5"
+            },
+            {
+              "id": 100,
+              "subject_id": 15,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1ZAPGehxSOgDgsAULED9PigVNK9GlOLLo/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 129,
+              "subject_id": 15,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Zj3R4VNl2fJhrmWsCpE0jv0D99yig0iG/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "unit 1 part1 Dsa.pdf"
+            },
+            {
+              "id": 130,
+              "subject_id": 15,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Kcz-fGpQUxt9tieyR8o1pIDWwSUVtjf2/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Asymptotic_Stack.pdf"
+            },
+            {
+              "id": 131,
+              "subject_id": 15,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1SsvpxD2BajYtIInC6tVApdbAH0_z__8/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ds unit 3.pdf"
+            },
+            {
+              "id": 132,
+              "subject_id": 15,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1S8qqDdgrqOk2P28NwU0cRZpslFwb18Ac/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ds unit 4.pdf"
+            },
+            {
+              "id": 133,
+              "subject_id": 15,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1aNIdumLJRV3HE8Hmi2h_b6iguocZ-8tW/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "ds unit 5.pdf"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "semester_id": 2,
+          "code": "25ES2CY101",
+          "name": "Python Programming Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 36,
+              "subject_id": 16,
+              "unit": "",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1PB0Qc5_7pxE6VIuC-10miQqyCxULK35r/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Python Programming Detailed PPT.pptx"
+            },
+            {
+              "id": 37,
+              "subject_id": 16,
+              "unit": "",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1UOrZavublKu3BIem9azW7YOFNvQZ5pFo/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DICT, STRING AND FUNCT.pptx"
+            },
+            {
+              "id": 38,
+              "subject_id": 16,
+              "unit": "",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1_BjRlX8tFSJZfOWaKGO1A2T7K0oxDNrp/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Python exception, module, libraries.pptx"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "semester_id": 2,
+          "code": "25BS2PH102",
+          "name": "Advanced Engineering Physics Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 18,
+          "semester_id": 2,
+          "code": "25ES2IT102",
+          "name": "Data Structures Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 19,
+          "semester_id": 2,
+          "code": "25HS2EN101",
+          "name": "English Language and Communication Skills Laboratory",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 20,
+          "semester_id": 2,
+          "code": "25ES2ME101",
+          "name": "Engineering Workshop",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 21,
+          "semester_id": 2,
+          "code": "25MN6HS103",
+          "name": "Happiness and Wellbeing",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 44,
+          "semester_id": 2,
+          "code": "25BS1PH102",
+          "name": "Advanced Engineering Physics",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 80,
+              "subject_id": 44,
+              "unit": "Unit-1(CH-1)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1DTkRJUGzgmaRTMmKGTtpL_w8QqVpugAN/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-1"
+            },
+            {
+              "id": 81,
+              "subject_id": 44,
+              "unit": "Unit-1(CH-2)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1Un5TaR23pkJk4eofqa5sZzyu4jHy0vhv/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-2"
+            },
+            {
+              "id": 82,
+              "subject_id": 44,
+              "unit": "Unit-2(CH-1)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1oX5iE2pUxgfT_m02f6sNgiDcTgRNpG2r/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-1"
+            },
+            {
+              "id": 83,
+              "subject_id": 44,
+              "unit": "Unit-2(CH-2)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1xQSrWfobtcRWsIJGi3LOvm4vpV-1mXG2/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-2"
+            },
+            {
+              "id": 84,
+              "subject_id": 44,
+              "unit": "Unit-3(CH-1)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1ZH2tfEyYM5g5pWHtpeqlf30qABockzv6/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-1"
+            },
+            {
+              "id": 85,
+              "subject_id": 44,
+              "unit": "Unit-3(CH-2)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1rnbzXtMgxevl_dGWBNoJj4Pb8fG8RedW/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-2"
+            },
+            {
+              "id": 86,
+              "subject_id": 44,
+              "unit": "Unit-4(CH-1)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1WwYmjDxROHUIW6JMcS1DE6Bqouzm-ErQ/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-1"
+            },
+            {
+              "id": 87,
+              "subject_id": 44,
+              "unit": "Unit-4(CH-2)",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1NjOoX61Dpm6itgg6hNzsMPqYbt6EJ4QA/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "CH-2"
+            },
+            {
+              "id": 88,
+              "subject_id": 44,
+              "unit": "Unit-5",
+              "type": "Notes",
+              "url": "https://drive.google.com/file/d/1ZP-5XXRf_U2j61p8E2ezuF-n-wMKv4eO/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit-5"
+            },
+            {
+              "id": 101,
+              "subject_id": 44,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/18ZJDTe_cQ5ka9uzsy4lcn_YwhainW-n7/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 123,
+              "subject_id": 44,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1H1Xv3nyHpzK7MqW2UpUSGeC27g-PPP-r/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R22",
+              "file_name": "LASER & Fiber optics-R22.pdf"
+            },
+            {
+              "id": 124,
+              "subject_id": 44,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1g7Mv7osN6nqHc0gOzxI6ziO-hEfefsg/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Quantum Physics & Band theory.pdf"
+            },
+            {
+              "id": 125,
+              "subject_id": 44,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1BO6QrYHm43z3R5KljpP8SSce_FVP5CmB/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-3.pdf"
+            },
+            {
+              "id": 126,
+              "subject_id": 44,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1Xz4WXOBqU_kWQDnkoonLdkIWGGgsHJ4r/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Semiconductor Devices.pdf"
+            },
+            {
+              "id": 127,
+              "subject_id": 44,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/16CHg3_yz35vTt0jm-5k6lqwWXlmRcfKN/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "AP Unit-V (Energy/Nano Materials).pdf"
+            },
+            {
+              "id": 128,
+              "subject_id": 44,
+              "unit": "All Units",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1SzHcx20BPpVaNEcc3sJCfRF8Y88jP_TY/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "AP UNIT 1-5.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "semester_key": "semester_3",
+      "name": "Semester 3",
+      "subjects": [
+        {
+          "id": 22,
+          "semester_id": 3,
+          "code": "25PC1CS201",
+          "name": "Object Oriented Programming Through JAVA",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 39,
+              "subject_id": 22,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/14dNwnmOANAbjv35mnRZGFMZOF38DmtT8/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "JAVA UNIT - I.pdf"
+            },
+            {
+              "id": 40,
+              "subject_id": 22,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1o8IfFA38vj3iqq0aSpUXrh5cu6iE7dqz/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "JAVA UNIT - II.pdf"
+            },
+            {
+              "id": 41,
+              "subject_id": 22,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1xDRQiCb5sBX2yETvSZ8T7dS3oDQqPLAl/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "JAVA UNIT - III.pdf"
+            },
+            {
+              "id": 42,
+              "subject_id": 22,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1GfdVOmXt2sp7NpsF7t2qsbF6ImuR2ufa/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "JAVA UNIT - IV.pdf"
+            },
+            {
+              "id": 43,
+              "subject_id": 22,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1-FOBLrbXgu7EZIQbE2c0eT_l7G9FQ8qU/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "JAVA UNIT - V.pdf"
+            },
+            {
+              "id": 102,
+              "subject_id": 22,
+              "unit": "",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1hf1OfDxoSE6eKE6LVD0-WXzLYg-4FdZU/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "semester_id": 3,
+          "code": "25PC1IT201",
+          "name": "Database Management Systems",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 44,
+              "subject_id": 23,
+              "unit": "",
+              "type": "Topic",
+              "url": "https://drive.google.com/file/d/1DpmaCopOcZf19Oj6nNDZKh9zM3HGCb0x/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "triggers.doc"
+            },
+            {
+              "id": 103,
+              "subject_id": 23,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1FpnpYPZ1toR-IX0SZ7YJ0jIy3u2n-25N/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "semester_id": 3,
+          "code": "25PC1CS202",
+          "name": "Unified Software Engineering",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 45,
+              "subject_id": 24,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1NgA646BB37GjNuSK5kDLUBZ05VbbEYYq/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SE_LectureNotes_Unit-I.pdf"
+            },
+            {
+              "id": 46,
+              "subject_id": 24,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1eHQHSy0afKWCihPLsQH02hHbSAgKaRFD/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SE Unit-2 Notes.docx"
+            },
+            {
+              "id": 47,
+              "subject_id": 24,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1GkNnHj6bS6Ia-MYugoBEx_7x1dQpqJO/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SE UNIT-III(Part-1).pdf"
+            },
+            {
+              "id": 48,
+              "subject_id": 24,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/13DZ3F7dqCeLy753NDd1_rK3GMDlivbOh/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SE UNIT-IV.ppt"
+            },
+            {
+              "id": 49,
+              "subject_id": 24,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1n2ZtFECeC4Vqjb56f-klxdsq0BeCQ3V5/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Risk management-unit 5-cse.pptx"
+            },
+            {
+              "id": 104,
+              "subject_id": 24,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1m3UQPA7nlh3BwhrtR_laVlyomJ-cEbTe/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "semester_id": 3,
+          "code": "25PC1IT208",
+          "name": "Computer Organization and Architecture",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 50,
+              "subject_id": 25,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1emwQDtRizdSgmjnfRTwUAVCCWWGNjJiP/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-III-PART-I CO.pdf"
+            },
+            {
+              "id": 51,
+              "subject_id": 25,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/12yx3r5ZfiMRVM4tRqkCj6u8ySnM5b5wX/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "unit 4 cache memory.pdf"
+            },
+            {
+              "id": 105,
+              "subject_id": 25,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1uEalegH2vkbHgzwikZWwWIPnVLS2_AJr/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "semester_id": 3,
+          "code": "25PC1CS204",
+          "name": "Discrete Structures and Graph Theory",
+          "is_theory": true,
+          "mapping_note": "MFCS resources from the supplied hub are mapped here; verify topic-by-topic against the R25 syllabus.",
+          "resources": [
+            {
+              "id": 52,
+              "subject_id": 26,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1hhXSnC_rs7qBmzMQO_Ni0r88ZdzWCI0j/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-1.pdf"
+            },
+            {
+              "id": 53,
+              "subject_id": 26,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1og1nWQGPjPuX4KiTHfXSR9c730wxxinn/view?usp=drive_link",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-2.pdf"
+            },
+            {
+              "id": 54,
+              "subject_id": 26,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1n0xdQPrdr_uyNX2TtKvyl4kvbUoruqUQ/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit-3.pdf"
+            },
+            {
+              "id": 55,
+              "subject_id": 26,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1c-JgQPaSpgvdE7DUUKnLy_lriwiXspEY/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit-4.pdf"
+            },
+            {
+              "id": 56,
+              "subject_id": 26,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1A7kd0XIr0GlAp9VSfonEiySGJXfGhzTX/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit-5.pdf"
+            },
+            {
+              "id": 106,
+              "subject_id": 26,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1magSEmphVazx58fB5XmBINGs5GtvW7bK/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            },
+            {
+              "id": 134,
+              "subject_id": 26,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1lIlIztkzyL0yqJ47XSYSx70EsDFH6lXQ/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "mfcs1.pdf"
+            },
+            {
+              "id": 135,
+              "subject_id": 26,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1kFk-8e6rquMpcQROQjlezDlBBdsHkxkE/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "mfcs2.pdf"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "semester_id": 3,
+          "code": "25HS1MG201",
+          "name": "Innovation and Entrepreneurship",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 107,
+              "subject_id": 27,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/18zPMbEjYlQ99TVkI4LeMPGqL1j7URVA8/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "semester_id": 3,
+          "code": "25PC2CS201",
+          "name": "OOP Java Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 29,
+          "semester_id": 3,
+          "code": "25PC2IT201",
+          "name": "DBMS Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 30,
+          "semester_id": 3,
+          "code": "25PC2CS202",
+          "name": "Unified Software Engineering Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 31,
+          "semester_id": 3,
+          "code": "25SD5CS201",
+          "name": "Data Visualization Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 32,
+          "semester_id": 3,
+          "code": "25MN6HS102",
+          "name": "Environmental Science",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 57,
+              "subject_id": 32,
+              "unit": "",
+              "type": "Mid 1",
+              "url": "https://drive.google.com/file/d/11TFC4shpmPLWYHn-iS7fExgjSsaqVSVm/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R22",
+              "file_name": "R22 ES Mid-1 Notes.pdf"
+            },
+            {
+              "id": 58,
+              "subject_id": 32,
+              "unit": "",
+              "type": "Mid 2",
+              "url": "https://drive.google.com/file/d/1sjCHDocP1JNXCJhHPLRhSnAqDBrfwUpM/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R22",
+              "file_name": "R22 ES Mid-2 Notes.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "semester_key": "semester_4",
+      "name": "Semester 4",
+      "subjects": [
+        {
+          "id": 33,
+          "semester_id": 4,
+          "code": "25BS1MT204",
+          "name": "Probability and Statistical Analysis",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 59,
+              "subject_id": 33,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/17LhUKGBAv5Imz1EJz2WVjue6vvz2Zq5c/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "UNIT-1.pdf"
+            },
+            {
+              "id": 60,
+              "subject_id": 33,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1BcFg3OigtA4iyW2klkH82uSzlNQ1AC5/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SIMA-UNIT-2.pdf"
+            },
+            {
+              "id": 61,
+              "subject_id": 33,
+              "unit": "Units 3, 4, 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1zrtE2ZKDNztPIyeerKlP0id6-GOKHGTg/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Sima (3,4,5).pdf"
+            },
+            {
+              "id": 62,
+              "subject_id": 33,
+              "unit": "Unit 5 alternative",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1QAZlmQ6nYCa1aSKSs1lC2fBqI1DVYuhp/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "5th unit sima.pdf"
+            },
+            {
+              "id": 63,
+              "subject_id": 33,
+              "unit": "",
+              "type": "Full set",
+              "url": "https://drive.google.com/file/d/17P4jwIjA5YVNiTSndPyxocXNNQwhirOC/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "SIMA NOTES Vedasi.pdf"
+            },
+            {
+              "id": 108,
+              "subject_id": 33,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/191peShGFtcivozJ8w7hkzZPauxACiP7X/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "semester_id": 4,
+          "code": "25PC1CS203",
+          "name": "Artificial Intelligence Essentials",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 109,
+              "subject_id": 34,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1KYzHY0fXFKKviEF1fwmFwCx9FtBamNS1/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "semester_id": 4,
+          "code": "25PC1IT204",
+          "name": "Operating Systems",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 64,
+              "subject_id": 35,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1ejPAaLaTXdsWsEVTSyQWaP5YwIkOEaYH/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "OS MATERIAL BY NP VNR.doc"
+            },
+            {
+              "id": 65,
+              "subject_id": 35,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1iKbAKLK1AtcRQAo-AsMIWmuHLsElD2qz/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Process Synchronization.pdf"
+            },
+            {
+              "id": 66,
+              "subject_id": 35,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1JjDkKkhE3I0Dcd4NHR4zYgU24dYLLkLO/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "OS 3rd unit 2nd part.pdf"
+            },
+            {
+              "id": 67,
+              "subject_id": 35,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1l6wsESF7ty9sAUhXGTPtw-VCtyQm_BrW/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Memory management.docx"
+            },
+            {
+              "id": 68,
+              "subject_id": 35,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1x9Zp9vci_V5YVzpR_bJMbuxrWWjS8Tr5/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit V_Protection.pdf"
+            },
+            {
+              "id": 110,
+              "subject_id": 35,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1nijXVt05YVe58zX1F-RHW5YVDUq170rZ/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "semester_id": 4,
+          "code": "25PC1CS205",
+          "name": "Design and Analysis of Algorithms",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 69,
+              "subject_id": 36,
+              "unit": "Unit 1",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1-HMlpvRHASs-7bo0SgOSf0DFkWjsZrx/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DAA-unit1 hand_written notes.pdf"
+            },
+            {
+              "id": 70,
+              "subject_id": 36,
+              "unit": "Unit 2",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1x7V9B58brL9Onah3c6Yq7Uzq6SsW0yi2/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DAA unit-2 Handwritten notes.pdf"
+            },
+            {
+              "id": 71,
+              "subject_id": 36,
+              "unit": "Unit 3",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1JqStn1HJTfXdBt_N0ae_rM1vad66VRV8/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DAA_unit3_(1).pdf"
+            },
+            {
+              "id": 72,
+              "subject_id": 36,
+              "unit": "Unit 4",
+              "type": "",
+              "url": "https://drive.google.com/file/d/1b0pttWmgYtHs51Ns8hK3HjCBS831mfTi/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Unit-4 Backtracking.pdf"
+            },
+            {
+              "id": 73,
+              "subject_id": 36,
+              "unit": "Unit 5",
+              "type": "",
+              "url": "https://drive.google.com/file/d/19UHiEVX4ZhfFttnORTffnXxBFFlPD-He/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DAA_UNIT_5.pdf"
+            },
+            {
+              "id": 74,
+              "subject_id": 36,
+              "unit": "",
+              "type": "All Units",
+              "url": "https://drive.google.com/file/d/1qE_amHDom5pWhQWyKXoajvStUzdxtMdP/view?usp=drivesdk",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "DAA-Notes-for-all-UNITS.pdf"
+            },
+            {
+              "id": 111,
+              "subject_id": 36,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/11wBoUMM6s59kiJrE5cmRiHiTOfj58_kZ/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "semester_id": 4,
+          "code": "25PC1CY201",
+          "name": "Computer Networks",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 112,
+              "subject_id": 37,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1R6uqpaQPkMJeQP_kho6ztpenyEbmIBd1/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "semester_id": 4,
+          "code": "25PW4CS201",
+          "name": "Design Thinking",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 113,
+              "subject_id": 38,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/1AuqhmetM-XXh1jJiX7LIlRuhnEeyfIGy/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "semester_id": 4,
+          "code": "25PC2CS203",
+          "name": "AI Essentials Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 40,
+          "semester_id": 4,
+          "code": "25PC2IN212",
+          "name": "OS and CN Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 41,
+          "semester_id": 4,
+          "code": "25BS2MT211",
+          "name": "Computational Mathematics Lab",
+          "is_theory": false,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 42,
+          "semester_id": 4,
+          "code": "25SD5CS202",
+          "name": "Web Application Development",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": []
+        },
+        {
+          "id": 43,
+          "semester_id": 4,
+          "code": "25VA7HS201",
+          "name": "Ancient Wisdom",
+          "is_theory": true,
+          "mapping_note": "",
+          "resources": [
+            {
+              "id": 114,
+              "subject_id": 43,
+              "unit": "Syllabus",
+              "type": "Syllabus",
+              "url": "https://drive.google.com/file/d/11U7VwB6MuITgOtvJ6EU1xVF_2Trex6Da/view?usp=sharing",
+              "description": "",
+              "website": "",
+              "source_regulation": "R25",
+              "file_name": "Syllabus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
